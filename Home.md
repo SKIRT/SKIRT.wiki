@@ -3,6 +3,9 @@ _© Astronomical Observatory, Ghent University_
 
 # Release notes
 
+[v7.1 release notes](https://github.com/SKIRT/SKIRT/wiki/v7.1-release-notes)
+[v7.1 release notes](../v7.1-release-notes)
+
 This page provide information on some important changes to the SKIRT code. The most recent changes are listed first.
 
 ## v7.1
