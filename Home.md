@@ -1,10 +1,14 @@
 **SKIRT -- An advanced radiative transfer code**
 _© Astronomical Observatory, Ghent University_
-***
 
 # Release notes
 
+This page provide information on some important changes to the SKIRT code. The most recent changes are listed first.
+
 ## v7.1
+June 25, 2007
+
+This is the first stable version of SKIRT 7, and the first public release of the SKIRT source code.
 
 - New environment
   - move to GitHub (supporting open source collaboration)
@@ -25,4 +29,3 @@ _© Astronomical Observatory, Ghent University_
 - New features
   - incorporate dust grain compositions for Forsterite, Enstatite, and Min's amorphous silicates
   - allow combining built-in and imported stellar geometries (e.g. AGN plus SPH galaxy) -- requires ski file upgrade
-
