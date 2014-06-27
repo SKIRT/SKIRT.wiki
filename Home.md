@@ -1,4 +1,4 @@
-SKIRT v7.1 was formally released in June 2014. It is the first public release of SKIRT; the source code is hosted on GitHub. 
+SKIRT v7.1 was formally released on June 25, 2014. It is the first public release of SKIRT; the source code is hosted on GitHub. 
 
 If you are migrating from SKIRT v6, read the wiki pages:
  - [Migrating from SKIRT v6](https://github.com/SKIRT/SKIRT/wiki/Migrating-from-SKIRT-v6)
