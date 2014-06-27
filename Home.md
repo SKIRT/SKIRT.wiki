@@ -12,4 +12,4 @@ If you are installing SKIRT for the first time:
 Other useful links:
  - the [official SKIRT web site](http://www.skirt.ugent.be), including complete documentation
  - the [SKIRT GitHub source code repository](https://github.com/SKIRT/SKIRT)
- - the [release notes for v7.1](https://github.com/SKIRT/SKIRT/releases).
+ - the [release notes for v7.1](https://github.com/SKIRT/SKIRT/releases)
