@@ -1,0 +1,3 @@
+This page lists the major new features added in the public version of SKIRT v7 (i.e. since moving to GitHub). The changes to the required software development environment are discussed [here](https://github.com/SKIRT/SKIRT/wiki/Migrating-from-SKIRT-v6).
+
+- incorporate dust grain compositions for Forsterite, Enstatite, and Min's amorphous silicates (June 25 -- git v7.1)
