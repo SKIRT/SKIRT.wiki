@@ -10,4 +10,4 @@ This page lists the major new features added in the public version of SKIRT v7 (
 | Move dust cell data into DustSystem and allocate dust absorption tables only when needed -> 5% performance increase and substantial memory savings when self-absorption is turned off | July 10, 2014  | git 52-168b1aa
 | Report memory usage at the end of a simulation run | July 10, 2014 | git 53-524d86d
 | Revise parallelization schemes for processing photon packages using lock-free recording in instruments and dust cells; allow number of photon packages up to 1e15; improve load balancing; space log messages by at least 3 seconds -- this change streamlines the code and will allow more effective MPI parallelization in the future | July 11, 2014 | git 58-b8c5326
-
+| Add StellarSurfaceGeometry (a sphere with outward-only radiation) | July 14, 2014 | git 60-cc5ecc8
