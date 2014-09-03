@@ -14,5 +14,5 @@ If you want to know what's new, read:
  - [New features in SKIRT v7](https://github.com/SKIRT/SKIRT/wiki/New-features-in-SKIRT-v7)
 
 Other useful links:
- - [official SKIRT web site](http://www.skirt.ugent.be), including complete documentation
+ - [Official SKIRT web site](http://www.skirt.ugent.be), including complete documentation
  - [SKIRT GitHub source code repository](https://github.com/SKIRT/SKIRT)
