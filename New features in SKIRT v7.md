@@ -11,7 +11,6 @@ This page lists the major new features added in the public version of SKIRT v7 (
 | Report memory usage at the end of a simulation run | July 10, 2014 | git 53-524d86d
 | Revise parallelization schemes for processing photon packages using lock-free recording in instruments and dust cells; allow number of photon packages up to 1e15; improve load balancing; space log messages by at least 3 seconds -- this change streamlines the code and will allow more effective MPI parallelization in the future | July 11, 2014 | git 58-b8c5326
 | Add StellarSurfaceGeometry (a sphere with outward-only radiation) | July 14, 2014 | git 60-cc5ecc8
-
 | Optimize PhotonPackage and DustGridPath classes for a 10% speedup | July 27, 2014 | git 67-220e2df
 | Remove unused min/maxSize attributes from Zubko*GrainSizeDistribution (requires a ski file upgrade when using these classes) | July 28, 2014 | git 68-be46407
 | Add grain size distribution to specify a single grain size | July 28, 2014 | git 69-8a94422
