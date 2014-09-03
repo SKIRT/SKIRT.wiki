@@ -14,7 +14,7 @@ This page lists the major new features added in the public version of SKIRT v7 (
 | Optimize PhotonPackage and DustGridPath classes for a 10% speedup | July 27, 2014 | git 67-220e2df
 | Remove unused min/maxSize attributes from Zubko*GrainSizeDistribution (requires a ski file upgrade when using these classes) | July 28, 2014 | git 68-be46407
 | Add grain size distribution to specify a single grain size | July 28, 2014 | git 69-8a94422
-| Add options for flux output style (neutral,wavelength,frequency) and list units in SED data files | Aug 19, 2014 | git 76-5fd2f93
+| Add options for flux output style (neutral, wavelength, frequency) and list units in SED data files | Aug 19, 2014 | git 76-5fd2f93
 | Add spherical hole geometry decorator | Aug 26, 2014 | git 77-384ef4e
 | Allow MultiFrameInstrument to output a seperate file for each stellar component | Aug 26, 2014 | git 78-daa8d20
 | Fix warnings/errors produced by Intel compiler v15  | Sep 3, 2014 | git 85-35bbbe6
