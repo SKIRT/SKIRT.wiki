@@ -18,3 +18,6 @@ This page lists the major new features added in the public version of SKIRT v7 (
 | Add spherical hole geometry decorator | Aug 26, 2014 | git 77-384ef4e
 | Allow MultiFrameInstrument to output a seperate file for each stellar component | Aug 26, 2014 | git 78-daa8d20
 | Fix warnings/errors produced by Intel compiler v15  | Sep 3, 2014 | git 85-35bbbe6
+| Add SolarPatchGeometry | Sep 22, 2014 | git 91-ce5990d
+| Add SpiralStructureGeometry | Sep 24, 2014 | git 92-a6a2f1c
+| Remove ExpDiskSpiralArmsGeometry; use SpiralStructureGeometry decorator instead (requires a ski file upgrade when using this geometry) | Oct 8 2014 | git 101-bb20df5
