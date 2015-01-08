@@ -25,6 +25,7 @@ This page lists the major new features added in the public version of SKIRT v7 (
 | Add RotateGeometry | Oct 27, 2014 | git 112-afe2193
 | Support multi-core build | Nov 18, 2014 | git 170-49bc4f9
 | Add SPHGeometry so that SPH densities can be used with decorators | Dec 10, 2014 | git 272-b6b0f13
+| Turn off collection and write down for instrument frames that are trivially zero (e.g. dust emission for simulation without dust emission) | Dec 11, 2014 | git 285-5192148
 | Fix problem with instrument arrays and FITS files larger than 16GB | Dec 17, 2014 | git 314-eb975a6
 | Support MPI parallelization for SKIRT simulations | Jan 7, 2015 | git 321-b838e7d (v7.2)
 | Add SkirtMakeUp, a wizard-GUI to configure ski/fski files | Jan 7, 2015 | git 321-b838e7d (v7.2)
