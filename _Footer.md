@@ -1,2 +1,2 @@
-**SKIRT -- 3D continuum radiative transfer in dusty systems**
+**SKIRT -- 3D dust radiative transfer**
 _© Astronomical Observatory, Ghent University_
