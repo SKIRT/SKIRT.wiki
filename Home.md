@@ -9,6 +9,10 @@ If you are migrating from SKIRT v6, read the wiki pages:
  - [New features in SKIRT v7](https://github.com/SKIRT/SKIRT/wiki/New-features-in-SKIRT-v7)
  - [Upgrading your ski files](https://github.com/SKIRT/SKIRT/wiki/Upgrading-your-ski-files)
 
+If you have trouble building SKIRT:
+ - consult the [installation guide](http://www.skirt.ugent.be/skirt/_installation_guide.html)
+ - read the wiki page on [build options](https://github.com/SKIRT/SKIRT/wiki/Build-options)
+
 If you want to know what's new, read:
  - [Release notes for v7](https://github.com/SKIRT/SKIRT/releases)
  - [New features in SKIRT v7](https://github.com/SKIRT/SKIRT/wiki/New-features-in-SKIRT-v7)
