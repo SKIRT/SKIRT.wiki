@@ -20,4 +20,9 @@ This page lists the major new features added in the public version of SKIRT v7 (
 | Fix warnings/errors produced by Intel compiler v15  | Sep 3, 2014 | git 85-35bbbe6
 | Add SolarPatchGeometry | Sep 22, 2014 | git 91-ce5990d
 | Add SpiralStructureGeometry | Sep 24, 2014 | git 92-a6a2f1c
-| Remove ExpDiskSpiralArmsGeometry; use SpiralStructureGeometry decorator instead (requires a ski file upgrade when using this geometry) | Oct 8 2014 | git 101-bb20df5
+| Remove ExpDiskSpiralArmsGeometry; use SpiralStructureGeometry decorator instead (requires a ski file upgrade when using this geometry) | Oct 8, 2014 | git 101-bb20df5
+| Perform early dust self-absorption cycles with less photons; add emissionBoost option | Oct 8, 2014 | git 103-3c44c85
+| Add RotateGeometry | Oct 27, 2014 | git 112-afe2193
+| Support multi-core build | Nov 18, 2014 | git 170-49bc4f9
+| Add SPHGeometry so that SPH densities can be used with decorators | Dec 10, 2014 | git 272-b6b0f13
+| Fix problem with instrument arrays and FITS files larger than 16GB | Dec 17, 2014 | git 314-eb975a6
