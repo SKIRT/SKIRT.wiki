@@ -29,3 +29,9 @@ This page lists the major new features added in the public version of SKIRT v7 (
 | Fix problem with instrument arrays and FITS files larger than 16GB | Dec 17, 2014 | git 314-eb975a6
 | Support MPI parallelization for SKIRT simulations (shooting photon packages and calculating dust emission spectra) | Jan 7, 2015 | git 321-b838e7d (v7.2)
 | Add SkirtMakeUp, a wizard-like GUI to configure ski/fski files | Jan 7, 2015 | git 321-b838e7d (v7.2)
+| Rename geometry decorator classes to consistently end in 'Decorator' (requires a ski file upgrade when using geometry decorators) | Jan 9, 2015 | git 329-47bede5
+| Implement SPH-based star bursting H II regions with MAPPINGS III SEDs | Jan 27, 2015 | git 346-586550a
+| Launch photons from stellar SPH particles using proper Gaussian kernel (small change to output for stellar systems imported from SPH) | Jan 27, 2015 | git 346-586550a
+| Add 'Combine' and 'Crop' geometry decorators | Feb 16, 2015 | git 387-06e76d5
+| Add grain compositions for amorphous hydrocarbon, enstatite and forsterite | Feb 16, 2015 | git 387-06e76d5
+| Add 'ReadFits' geometry defining a 3D density distribution from a 2D observed image | Feb 16, 2015 | git 387-06e76d5
