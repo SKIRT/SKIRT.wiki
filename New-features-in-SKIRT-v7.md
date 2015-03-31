@@ -35,3 +35,6 @@ This page lists the major new features added in the public version of SKIRT v7 (
 | Add 'Combine' and 'Crop' geometry decorators | Feb 16, 2015 | git 387-06e76d5
 | Add grain compositions for amorphous hydrocarbon, enstatite and forsterite | Feb 16, 2015 | git 387-06e76d5
 | Add 'ReadFits' geometry defining a 3D density distribution from a 2D observed image | Feb 16, 2015 | git 387-06e76d5
+| Add extra bands for luminosity normalization | Feb 27, 2015 | git 402-ea1fddd
+| Fix an issue for hierarchical grids where a photon package could get stuck in a dust cell | Mar 2, 2015 | git 403-ad0b415
+| Fix several issues in ReadFitsGeometry class | Mar 11, 2015 | git 405-492776b
