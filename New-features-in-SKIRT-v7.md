@@ -40,5 +40,6 @@ This page lists the major new features added in the public version of SKIRT v7 (
 | Fix several issues in ReadFitsGeometry class | Mar 11, 2015 | git 405-492776b
 | Add the LaserGeometry class | Apr 18, 2015 | git 419-d1ef411
 | Add the Cub- and SpheBackgroundGeometry classes | Apr 18, 2015 | git 419-d1ef411
-| Add the SpectralLuminosity-StellarCompNormalization class | Apr 18, 2015 | git 419-d1ef411
+| Add the SpectralLuminosityStellarCompNormalization class | Apr 18, 2015 | git 419-d1ef411
 | Fix bug in UniformSmoothingKernel causing clumps to be way too heavy | Apr 18, 2015 | git 419-d1ef411
+| Minor improvements in memory management (Array, TransientDustEmmissivity) | Apr 18, 2015 | git 419-d1ef411
