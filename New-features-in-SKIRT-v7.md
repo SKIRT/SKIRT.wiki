@@ -38,3 +38,7 @@ This page lists the major new features added in the public version of SKIRT v7 (
 | Add extra bands for luminosity normalization | Feb 27, 2015 | git 402-ea1fddd
 | Fix an issue for hierarchical grids where a photon package could get stuck in a dust cell | Mar 2, 2015 | git 403-ad0b415
 | Fix several issues in ReadFitsGeometry class | Mar 11, 2015 | git 405-492776b
+| Add the LaserGeometry class | Apr 18, 2015 | git 419-d1ef411
+| Add the Cub- and SpheBackgroundGeometry classes | Apr 18, 2015 | git 419-d1ef411
+| Add the SpectralLuminosity-StellarCompNormalization class | Apr 18, 2015 | git 419-d1ef411
+| Fix bug in UniformSmoothingKernel causing clumps to be way too heavy | Apr 18, 2015 | git 419-d1ef411
