@@ -43,3 +43,5 @@ This page lists the major new features added in the public version of SKIRT v7 (
 | Add the SpectralLuminosityStellarCompNormalization class | Apr 18, 2015 | git 419-d1ef411
 | Fix bug in UniformSmoothingKernel causing clumps to be way too heavy | Apr 18, 2015 | git 419-d1ef411
 | Minor improvements in memory management (Array, TransientDustEmmissivity) | Apr 18, 2015 | git 419-d1ef411
+| Parallelize calculation of dust density during setup with MPI as well as threads | May 20, 2015 | git 458-ff248ca
+| Streamline format of column text files (consistent header style, use spaces rather than tabs) | May 20, 2015 | git 458-ff248ca
