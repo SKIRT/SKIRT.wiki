@@ -46,3 +46,4 @@ This page lists the major new features added in the public version of SKIRT v7 (
 | Parallelize calculation of dust density during setup with MPI as well as threads | May 20, 2015 | git 458-ff248ca
 | Streamline format of column text files (consistent header style, use spaces rather than tabs) | May 20, 2015 | git 458-ff248ca
 | Fix crash in SkirtMakeUp when editing values with allowed range "value>0" | May 20, 2015 | git 458-ff248ca
+| Fix multi-threading for panchromatic simulation without MPI (problem introduced May 20) | June 8, 2015 | git 471-8545ac5
