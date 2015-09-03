@@ -47,3 +47,12 @@ This page lists the major new features added in the public version of SKIRT v7 (
 | Streamline format of column text files (consistent header style, use spaces rather than tabs) | May 20, 2015 | git 458-ff248ca
 | Fix crash in SkirtMakeUp when editing values with allowed range "value>0" | May 20, 2015 | git 458-ff248ca
 | Fix multi-threading for panchromatic simulation without MPI (problem introduced May 20) | June 8, 2015 | git 471-8545ac5
+| Add classes to import AMR data using spherical coordinates | Sep 3, 2015 | git 547-d777ddd
+| In FullInstrument, write down scattered dust emission flux separately (text columns in SED output files CHANGED) | Sep 3, 2015 | git 547-d777ddd
+| Fix two-phase dust grid | Sep 3, 2015 | git 547-d777ddd
+| Add CylindricalCavityGeometryDecorator | Sep 3, 2015 | git 547-d777ddd
+| Correct rotation matrix in RotateGeometryDecorator when sin(gamma)!=0 | Sep 3, 2015 | git 547-d777ddd
+| Allow anisotropic inner radius for torus (implemented for dust geometry only) | Sep 3, 2015 | git 547-d777ddd
+| Add two new properties to the MonteCarloSimulation class that decide when a photon package can be declared dead. The minimum weight reduction factor specifies that a photon package needs to have reduced its weight by a certain factor. We can also require that a photon package experiences a number of scattering events. This number is wavelength-dependent; in particular, it scales with the total dust extinction coefficient. | Sep 3, 2015 | git 547-d777ddd
+| Merge SPH starbust capability into SPHStellarComp -- **requires ski file upgrade** | Sep 3, 2015 | git 547-d777ddd
+| Allow importing velocity information for SPH particles, causing a corresponding doppler shift in the SED of each particle | Sep 3, 2015 | git 547-d777ddd
