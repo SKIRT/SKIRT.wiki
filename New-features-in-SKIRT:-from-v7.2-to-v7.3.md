@@ -35,8 +35,9 @@ This page lists the changes to SKIRT between version 7.2 (January 7, 2015) and v
 |  |  | git
 |  |  | git
 |  |  | git
-|  |  | git
-|  |  | git
+| Add the ThemisDustMix class implementing the Themis dust model | Dec 8, 2015 | ab8303f
+| Add the SimpleOligoDustMix class with user-specified dust properties at each of the simulation's wavelengths | Dec 21, 2015 | 8ceb244
+| Add an option to calculate and output the mean radiation field in every voxel for oligochromatic simulations | Dec 21, 2015 | 8ceb244
 | Make some infrequently used DustSystem properties silent (meaning they don't show up in the Q&A session)  | Dec 22, 2015 | 9f8597f
 | Add two silent properties to the MonteCarloSimulation class that decide when a photon package can be declared dead (the minimum weight reduction factor and the minimum number of scattering events). | Dec 22, 2015 | 9f8597f
 | Add three silent properties to determine the degree of composite biasing for photon scattering and for stellar and dust emission, and set the default value for each property to 1/2. | Dec 22, 2015 | 9f8597f
