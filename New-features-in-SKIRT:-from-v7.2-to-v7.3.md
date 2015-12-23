@@ -27,14 +27,17 @@ This page lists the changes to SKIRT between version 7.2 (January 7, 2015) and v
 | Allow anisotropic inner radius for torus (implemented for dust geometry only) | Sep 3, 2015 | d777ddd
 | Merge SPH starbust capability into SPHStellarComp -- **requires ski file upgrade** | Sep 3, 2015 | d777ddd
 | Allow importing velocity information for SPH particles, causing a corresponding doppler shift in the SED of each particle | Sep 3, 2015 | d777ddd
-|  |  | git
-|  |  | git
-|  |  | git
-|  |  | git
-|  |  | git
-|  |  | git
-|  |  | git
-|  |  | git
+| Add the ConicalShellGeometry class | Oct 5, 2015 | 22dcfa2
+| Add option to output text file with indicative temperature per dust cell | Oct 6, 2015 | 0a48cdb
+| Reorganize all DustGrid classes to use the Mesh classes and allow domains with specified min/max position (rather than symmetric extent) -- **requires ski file upgrade** | Oct 31, 2015 | ac5ad0e
+| Adjust all frame instruments to use field of view with specified min/max position (rather than symmetric extent) --  **requires ski file upgrade** | Oct 31, 2015 | ac5ad0e
+| Add command-line options for advanced memory logging | Dec 7, 2015 | 56dab90
+| Add BrokenExpDiskGeometry class | Dec 7, 2015 | 56dab90
+| Support scattering of polarized radiation off dust grains throughout the code; see the new concept note for more information | Dec 7, 2015 | 56dab90
+| Support scattering of polarized radiation off dust grains throughout the code add polarized versions of the Drain & Li (2001) dust grain compositions | Dec 7, 2015 | 56dab90
+
+
+
 | Add the ThemisDustMix class implementing the Themis dust model | Dec 8, 2015 | ab8303f
 | Add the SimpleOligoDustMix class with user-specified dust properties at each of the simulation's wavelengths | Dec 21, 2015 | 8ceb244
 | Add an option to calculate and output the mean radiation field in every voxel for oligochromatic simulations | Dec 21, 2015 | 8ceb244
