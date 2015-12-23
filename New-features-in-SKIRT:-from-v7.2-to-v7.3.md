@@ -26,6 +26,19 @@ This page lists the changes to SKIRT between version 7.2 (January 7, 2015) and v
 | Add CylindricalCavityGeometryDecorator | Sep 3, 2015 | git 547-d777ddd
 | Correct rotation matrix in RotateGeometryDecorator when sin(gamma)!=0 | Sep 3, 2015 | git 547-d777ddd
 | Allow anisotropic inner radius for torus (implemented for dust geometry only) | Sep 3, 2015 | git 547-d777ddd
-| Add two new properties to the MonteCarloSimulation class that decide when a photon package can be declared dead. The minimum weight reduction factor specifies that a photon package needs to have reduced its weight by a certain factor. We can also require that a photon package experiences a number of scattering events. This number is wavelength-dependent; in particular, it scales with the total dust extinction coefficient. | Sep 3, 2015 | git 547-d777ddd
+| Add two new properties to the MonteCarloSimulation class that decide when a photon package can be declared dead. The minimum weight reduction factor specifies that a photon package needs to have reduced its weight by a certain factor. We can also require that a photon package experiences a number of scattering events. | Sep 3, 2015 | git 547-d777ddd
 | Merge SPH starbust capability into SPHStellarComp -- **requires ski file upgrade** | Sep 3, 2015 | git 547-d777ddd
 | Allow importing velocity information for SPH particles, causing a corresponding doppler shift in the SED of each particle | Sep 3, 2015 | git 547-d777ddd
+|  |  | git
+|  |  | git
+|  |  | git
+|  |  | git
+|  |  | git
+|  |  | git
+|  |  | git
+|  |  | git
+|  |  | git
+|  |  | git
+|  |  | git
+|  |  | git
+|  |  | git
