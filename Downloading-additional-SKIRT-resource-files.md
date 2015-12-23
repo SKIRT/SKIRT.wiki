@@ -2,11 +2,11 @@ As a general rule, the SKIRT code repository includes the resource data files us
 
 Use the following procedure to download these additional "external" resources from the SKIRT web site.
 
-- in a Terminal shell window, change to your SKIRT/git directory:
+- In a Terminal shell window, change to your SKIRT/git directory:
 
         cd ~/SKIRT/git
 
-- execute the "downloadextdat.sh" bash shell script:
+- Execute the "downloadextdat.sh" bash shell script:
 
         ./downloadextdat.sh
 
