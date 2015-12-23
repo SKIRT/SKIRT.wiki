@@ -25,7 +25,6 @@ This page lists the changes to SKIRT between version 7.2 (January 7, 2015) and v
 | Add CylindricalCavityGeometryDecorator | Sep 3, 2015 | d777ddd
 | Correct rotation matrix in RotateGeometryDecorator when sin(gamma)!=0 | Sep 3, 2015 | d777ddd
 | Allow anisotropic inner radius for torus (implemented for dust geometry only) | Sep 3, 2015 | d777ddd
-| Add two new properties to the MonteCarloSimulation class that decide when a photon package can be declared dead. The minimum weight reduction factor specifies that a photon package needs to have reduced its weight by a certain factor. We can also require that a photon package experiences a number of scattering events. | Sep 3, 2015 | d777ddd
 | Merge SPH starbust capability into SPHStellarComp -- **requires ski file upgrade** | Sep 3, 2015 | d777ddd
 | Allow importing velocity information for SPH particles, causing a corresponding doppler shift in the SED of each particle | Sep 3, 2015 | d777ddd
 |  |  | git
@@ -39,5 +38,7 @@ This page lists the changes to SKIRT between version 7.2 (January 7, 2015) and v
 |  |  | git
 |  |  | git
 |  |  | git
-| Change default values for PanDustSystem properties *selfAbsorption* and *writeISRF* to false | Dec 22, 2015 | git 9f8597f
-| Remove PDF documentation, because it became to unwieldy and hard to support | Dec 23, 2015 | git b2b9a19 (v7.3) 
+| Add two new properties to the MonteCarloSimulation class that decide when a photon package can be declared dead. The minimum weight reduction factor specifies that a photon package needs to have reduced its weight by a certain factor. We can also require that a photon package experiences a number of scattering events. | Dec 22, 2015 | 9f8597f
+| Add new properties to determine the degree of composite biasing for photon scattering and for stellar and dust emission, and sent the default value to 1/2. | Dec 22, 2015 | 9f8597f
+| Change default values for PanDustSystem properties *selfAbsorption* and *writeISRF* to false | Dec 22, 2015 | 9f8597f
+| Remove PDF documentation, because it became too unwieldy and hard to support | Dec 23, 2015 | b2b9a19 (v7.3) 
