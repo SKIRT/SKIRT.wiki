@@ -18,7 +18,7 @@ This page lists the changes to SKIRT between version 7.2 (January 7, 2015) and v
 | Minor improvements in memory management (Array, TransientDustEmmissivity) | Apr 18, 2015 | git d1ef411
 | Parallelize calculation of dust density during setup with MPI as well as threads | May 20, 2015 | git ff248ca
 | Streamline format of column text files (consistent header style, use spaces rather than tabs) | May 20, 2015 | git ff248ca
-| Fix crash in SkirtMakeUp when editing values with allowed range "value>0" | May 20, 2015 | git 458-ff248ca
+| Fix crash in SkirtMakeUp when editing values with allowed range "value>0" | May 20, 2015 | git ff248ca
 | Fix multi-threading for panchromatic simulation without MPI (problem introduced May 20) | June 8, 2015 | git 8545ac5
 | Add classes to import AMR data using spherical coordinates | Sep 3, 2015 | git d777ddd
 | In FullInstrument, write down scattered dust emission flux separately (text columns in SED output files CHANGED) | Sep 3, 2015 | git d777ddd
@@ -41,4 +41,4 @@ This page lists the changes to SKIRT between version 7.2 (January 7, 2015) and v
 |  |  | git
 |  |  | git
 | Change default values for PanDustSystem properties *selfAbsorption* and *writeISRF* to false | Dec 22, 2015 | git 9f8597f
-| Remove PDF documentation, because it became to unwieldy and hard to support | Dec 23, 2015 | v7.3 (git b2b9a19) 
+| Remove PDF documentation, because it became to unwieldy and hard to support | Dec 23, 2015 | git b2b9a19 (v7.3) 
