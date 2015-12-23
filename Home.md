@@ -6,7 +6,6 @@ If you are installing SKIRT for the first time:
 
 If you are migrating from SKIRT v6, read the wiki pages:
  - [Migrating from SKIRT v6](https://github.com/SKIRT/SKIRT/wiki/Migrating-from-SKIRT-v6)
- - [New features in SKIRT v7](https://github.com/SKIRT/SKIRT/wiki/New-features-in-SKIRT-v7)
  - [Upgrading your ski files](https://github.com/SKIRT/SKIRT/wiki/Upgrading-your-ski-files)
 
 If you have trouble building SKIRT:
@@ -15,7 +14,9 @@ If you have trouble building SKIRT:
 
 If you want to know what's new, read:
  - [Release notes for v7](https://github.com/SKIRT/SKIRT/releases)
- - [New features in SKIRT v7](https://github.com/SKIRT/SKIRT/wiki/New-features-in-SKIRT-v7)
+ - [New features in SKIRT from v7.0 to v7.2](https://github.com/SKIRT/SKIRT/wiki/New-features-in-SKIRT:-from-v7.0-to-v7.2)
+ - [New features in SKIRT from v7.2 to v7.3](https://github.com/SKIRT/SKIRT/wiki/New-features-in-SKIRT:-from-v7.2-to-v7.3)
+ - [New features in SKIRT from v7.3 to ...](https://github.com/SKIRT/SKIRT/wiki/New-features-in-SKIRT:-from-v7.3-to-...)
 
 Other useful links:
  - [Official SKIRT web site](http://www.skirt.ugent.be), including complete documentation
