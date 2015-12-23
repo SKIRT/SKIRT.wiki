@@ -1,4 +1,4 @@
-SKIRT v7.2 was formally released on January 7, 2015. The source code is publicly available on GitHub. 
+The SKIRT v7.3 source code was pushed to the public GitHub repository on January 7, 2015.
 
 If you are installing SKIRT for the first time:
  - follow the instructions provided in the [installation guide](http://www.skirt.ugent.be/skirt/_installation_guide.html)
