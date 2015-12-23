@@ -4,4 +4,4 @@ The SKIRT build procedure offers some options that can be easily adjusted. Locat
 
 - BUILDING_WITH_MPI: by default, the code is built with support for MPI parallelization when the host system offers MPI. To build without MPI support even on systems that offer MPI, precede the corresponding CONFIG line with a # comment character.
 
-- BUILDING_MEMORY: enables support for the "-l <limit>" command line option, which requests advanced logging of memory allocation/deallocation during a SKIRT simulation run. By default, support for this option is turned off.
+- BUILDING_MEMORY: enables support for the "-l <<limit>>" command line option, which requests advanced logging of memory allocation/deallocation during a SKIRT simulation run. By default, support for this option is turned off.
