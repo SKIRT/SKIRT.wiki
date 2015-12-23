@@ -34,7 +34,7 @@ This page lists the changes to SKIRT between version 7.2 (January 7, 2015) and v
 | Add command-line options for advanced memory logging | Dec 7, 2015 | 56dab90
 | Add BrokenExpDiskGeometry class | Dec 7, 2015 | 56dab90
 | Support scattering of polarized radiation off dust grains throughout the code; the FullInstrument records and outputs the Stokes vector components when relevant; see the concept note on [polarization in SKIRT](http://www.skirt.ugent.be/skirt/_polarization.html) | Dec 7, 2015 | 56dab90
-| Add polarized versions of the Drain & Li (2001) dust grain compositions; because of the size of the data files, they are offered as a separate download (see XXXX) | Dec 7, 2015 | 56dab90
+| Add polarized versions of the Drain & Li (2001) dust grain compositions; because of the size of the data files, they are offered as a separate download as described [here](https://github.com/SKIRT/SKIRT/wiki/Downloading-additional-SKIRT-resource-files) | Dec 7, 2015 | 56dab90
 | Add the ThemisDustMix class implementing the Themis dust model | Dec 8, 2015 | ab8303f
 | Add the SimpleOligoDustMix class with user-specified dust properties at each of the simulation's wavelengths | Dec 21, 2015 | 8ceb244
 | Add an option to calculate and output the mean radiation field in every voxel for oligochromatic simulations | Dec 21, 2015 | 8ceb244
