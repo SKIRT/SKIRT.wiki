@@ -31,7 +31,7 @@ This page lists the changes to SKIRT between version 7.2 (January 7, 2015) and v
 | Add option to output text file with indicative temperature per dust cell | Oct 6, 2015 | 0a48cdb
 | Reorganize all DustGrid classes to use the Mesh classes and allow domains with specified min/max position (rather than symmetric extent); see the concept note on [spatial grids](http://www.skirt.ugent.be/skirt/_spatial_grids.html) -- **requires ski file upgrade** | Oct 31, 2015 | ac5ad0e
 | Adjust all frame instruments to use field of view with specified min/max position (rather than symmetric extent) --  **requires ski file upgrade** | Oct 31, 2015 | ac5ad0e
-| Add command-line options for advanced memory logging | Dec 7, 2015 | 56dab90
+| Add command-line options for memory logging; see [command-line options](http://www.skirt.ugent.be/skirt/_user_cmd_line.html) | Dec 7, 2015 | 56dab90
 | Add BrokenExpDiskGeometry class | Dec 7, 2015 | 56dab90
 | Support scattering of polarized radiation off dust grains throughout the code; the FullInstrument records and outputs the Stokes vector components when relevant; see the concept note on [polarization in SKIRT](http://www.skirt.ugent.be/skirt/_polarization.html) | Dec 7, 2015 | 56dab90
 | Add polarized versions of the Drain & Li (2001) dust grain compositions; because of the size of the data files, they are offered as a separate download as described [here](https://github.com/SKIRT/SKIRT/wiki/Downloading-additional-SKIRT-resource-files) | Dec 7, 2015 | 56dab90
