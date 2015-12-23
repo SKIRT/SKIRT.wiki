@@ -1,4 +1,4 @@
-This page lists the major new features added in the public version of SKIRT v7 (i.e. since moving to GitHub). The changes to the required software development environment are discussed [here](https://github.com/SKIRT/SKIRT/wiki/Migrating-from-SKIRT-v6). The 'technical' changes to the build procedure are listed [here](https://github.com/SKIRT/SKIRT/releases).
+This page lists the changes to SKIRT since it was moved to GitHub and up to version 7.2 (January 7, 2015), in chronological order.
 
 |Feature | Date committed | Commit hash
 |:-------|:-----|:------
