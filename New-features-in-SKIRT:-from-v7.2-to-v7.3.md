@@ -37,8 +37,8 @@ This page lists the changes to SKIRT between version 7.2 (January 7, 2015) and v
 |  |  | git
 |  |  | git
 |  |  | git
-|  |  | git
-| Add two new properties to the MonteCarloSimulation class that decide when a photon package can be declared dead. The minimum weight reduction factor specifies that a photon package needs to have reduced its weight by a certain factor. We can also require that a photon package experiences a number of scattering events. | Dec 22, 2015 | 9f8597f
-| Add new properties to determine the degree of composite biasing for photon scattering and for stellar and dust emission, and sent the default value to 1/2. | Dec 22, 2015 | 9f8597f
+| Make some infrequently used DustSystem properties silent (meaning they don't show up in the Q&A session)  | Dec 22, 2015 | 9f8597f
+| Add two silent properties to the MonteCarloSimulation class that decide when a photon package can be declared dead (the minimum weight reduction factor and the minimum number of scattering events). | Dec 22, 2015 | 9f8597f
+| Add three silent properties to determine the degree of composite biasing for photon scattering and for stellar and dust emission, and set the default value for each property to 1/2. | Dec 22, 2015 | 9f8597f
 | Change default values for PanDustSystem properties *selfAbsorption* and *writeISRF* to false | Dec 22, 2015 | 9f8597f
 | Remove PDF documentation, because it became too unwieldy and hard to support | Dec 23, 2015 | b2b9a19 (v7.3) 
