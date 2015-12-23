@@ -40,5 +40,5 @@ This page lists the changes to SKIRT between version 7.2 (January 7, 2015) and v
 |  |  | git
 |  |  | git
 |  |  | git
-|  |  | git
-|  |  | git
+| Change default values for PanDustSystem properties *selfAbsorption* and *writeISRF* to false | Dec 22, 2015 | git 9f8597f
+| Remove PDF documentation, because it became to unwieldy and hard to support | Dec 23, 2015 | v7.3 (git b2b9a19) 
