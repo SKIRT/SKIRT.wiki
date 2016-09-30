@@ -13,10 +13,10 @@ If you have trouble building SKIRT:
  - read the wiki page on [build options](https://github.com/SKIRT/SKIRT/wiki/Build-options)
 
 If you want to know what's new, read:
- - [Release notes for v7](https://github.com/SKIRT/SKIRT/releases)
+ - [Release notes for v7 through v7.4](https://github.com/SKIRT/SKIRT/releases)
  - [New features in SKIRT from v7.0 to v7.2](https://github.com/SKIRT/SKIRT/wiki/New-features-in-SKIRT:-from-v7.0-to-v7.2)
  - [New features in SKIRT from v7.2 to v7.3](https://github.com/SKIRT/SKIRT/wiki/New-features-in-SKIRT:-from-v7.2-to-v7.3)
- - [New features in SKIRT from v7.3 to ...](https://github.com/SKIRT/SKIRT/wiki/New-features-in-SKIRT:-from-v7.3-to-v7.4)
+ - [New features in SKIRT from v7.3 to v7.4](https://github.com/SKIRT/SKIRT/wiki/New-features-in-SKIRT:-from-v7.3-to-v7.4)
 
 Other useful links:
  - [Official SKIRT web site](http://www.skirt.ugent.be), including complete documentation
