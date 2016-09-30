@@ -9,4 +9,4 @@ This page lists the changes to SKIRT that occurred after version 7.3 (December 2
 | Adjust polarization sign conventions to fully match IAU recommendations | Jun 22, 2016 | 6db5aec
 | Before building Voronoi grid, remove sites that are too close to each other | Aug 23, 2016 | 845058f
 | Add synthetic circular polarization option to electron dust mix | Sep 19, 2016 | 214785a
-| Substantial update to multiprocessing capabilities: introduce data parallelization mode (-d command line option) and streamline task parallelization mode | Sep 30, 2016 | v7.4 
+| Substantial update to multiprocessing capabilities: introduce data parallelization mode (-d command line option) and streamline task parallelization mode | Sep 30, 2016 | v7.4 03f9ce5
